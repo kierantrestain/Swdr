@@ -8,6 +8,8 @@ This is a partial notice collection for the pinned npm packages reviewed in the 
 - [lucide-react 0.468.0](LICENSES/lucide-react@0.468.0/LICENSE)
 - [pg-int8 1.0.1](LICENSES/pg-int8@1.0.1/LICENSE)
 - [pg 8.20.0](LICENSES/pg@8.20.0/LICENSE)
+- [pg-types 2.2.0](LICENSES/pg-types@2.2.0/LICENSE)
+- [pgpass 1.0.5](LICENSES/pgpass@1.0.5/LICENSE)
 - [postgres-array 2.0.0](LICENSES/postgres-array@2.0.0/license)
 - [postgres-bytea 1.0.1](LICENSES/postgres-bytea@1.0.1/license)
 - [postgres-date 1.0.7](LICENSES/postgres-date@1.0.7/license)
