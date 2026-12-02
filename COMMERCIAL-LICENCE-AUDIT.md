@@ -9,9 +9,9 @@
 - Candidate source version `0.1.0`.
 - [Earlier release audit](COMMERCIAL-RELEASE-AUDIT.md) and [product licensing policy](PRODUCT-LICENSING.md).
 
-[npm lockfile](package-lock.json) and [partial package notices](THIRD_PARTY_NOTICES.md). The evidence register records package archives matching lockfile integrity. Generated SWDR theme files record Astryx CLI/core 0.7.16.
+[npm lockfile](package-lock.json) and [production npm notices](THIRD_PARTY_NOTICES.md). The evidence register records package archives matching lockfile integrity. Generated SWDR theme files record Astryx CLI/core 0.7.16.
 
-[CycloneDX lockfile inventory](sbom.npm-lock.cdx.json) records the production package resolution. Coverage of optional platform packages, operating system and native libraries, build inputs, bundled assets and actual release files still requires artifact reconciliation.
+[CycloneDX lockfile inventory](sbom.npm-lock.cdx.json) records 53 production lockfile entries across 52 distinct packages, with archive hashes and lockfile paths. Coverage of optional platform packages, operating system and native libraries, build inputs, bundled assets and actual release files still requires artifact reconciliation.
 
 ## Commercial distribution permissions
 
@@ -19,7 +19,7 @@
 | --- | --- | --- | --- | --- | --- |
 | NO | NO | NO | NO | NO | NO |
 
-Engineering must verify shipped ProseMirror, Astryx, fonts and bundled assets and place confirmed notices in output. All 13 production npm entries with missing lockfile licence fields now have upstream terms recorded and notices collected. The pg-types and pgpass package READMEs contain the MIT texts and match their pinned upstream revisions.
+Engineering must establish the source and redistribution rights for the seven `public/portraits/*.jpg` images introduced at [649c095](https://github.com/kierantrestain/Swdr/commit/649c0959c2494c21a81b3b1bf869f8a7e83db1ca), confirm rights for the two application icons, and verify notices in the customer deployment including the serverless output. The local Vite build includes the notices for ProseMirror, Astryx and Courier Prime. The package gate validates lockfile versions and integrity against the evidence before copying notices. The notice result is NO until the asset rights and exact deployment output are verified. All 13 production npm entries with missing lockfile licence fields now have upstream terms recorded and notices collected. The pg-types and pgpass package READMEs contain the MIT texts and match their pinned upstream revisions.
 
 ## Pinned npm archive evidence
 
