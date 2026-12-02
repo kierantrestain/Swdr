@@ -1,0 +1,1318 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "swdr",
+      "version": "0.1.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "anthropic-ai-sdk@1.10.0",
+      "name": "@anthropic-ai/sdk",
+      "version": "1.10.0",
+      "purl": "pkg:npm/%40anthropic-ai/sdk@1.10.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@anthropic-ai/sdk/-/sdk-1.10.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/@anthropic-ai/sdk"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8f8b9572de69dda188cff054e0af15539bedd80e80b9e1d3bf1da07c5df1af8995a701fd20931610050a3704b075948938742ad596b6b6fe61b98739bf4d83d3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "astryxdesign-core@0.7.16",
+      "name": "@astryxdesign/core",
+      "version": "0.7.16",
+      "purl": "pkg:npm/%40astryxdesign/core@0.7.16",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@astryxdesign/core/-/core-0.7.16.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/@astryxdesign/core"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "dc51501883a245573396b06d447fcf9b84d0c25e855530a432119f96355cc63181635009e32871e9f4459cfecdc3f5a36a2735be77b64db27b1d6d34777bcad9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "astryxdesign-theme-neutral@0.7.16",
+      "name": "@astryxdesign/theme-neutral",
+      "version": "0.7.16",
+      "purl": "pkg:npm/%40astryxdesign/theme-neutral@0.7.16",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@astryxdesign/theme-neutral/-/theme-neutral-0.7.16.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/@astryxdesign/theme-neutral"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e2d8d5beb2fd54cda3a5f4dc78e4676169d1f5f8928fddecb00528efce9898e0e5387a1922cd5bfda09c982971af45547465616b8cb7dc3a42aa8bad9b017c0d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "astryxdesign-theme-stone@0.7.16",
+      "name": "@astryxdesign/theme-stone",
+      "version": "0.7.16",
+      "purl": "pkg:npm/%40astryxdesign/theme-stone@0.7.16",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@astryxdesign/theme-stone/-/theme-stone-0.7.16.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/@astryxdesign/theme-stone"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b2aef382ebf926d2277d3ccead7b7d4b6cd9b010ed9a17a6358c7b85644a8d91b82b6f2f9d0c8335cfa22629fb55385f5972e81112e985b994b99fa7db69d9e6"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "babel-runtime@7.29.14",
+      "name": "@babel/runtime",
+      "version": "7.29.14",
+      "purl": "pkg:npm/%40babel/runtime@7.29.14",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/runtime/-/runtime-7.29.14.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/@babel/runtime"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "639b6a7af41a500661863f3606960c342d6cb2f2d04d501fc0a766f22cbcab09a1bc2dbf0a9700bbc382f9012d8ccee9324ee49f1f37bb5423f20ce489cc9e97"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "csstype@3.2.3",
+      "name": "csstype",
+      "version": "3.2.3",
+      "purl": "pkg:npm/csstype@3.2.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/csstype"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "cf51c629c632db103c00641fc2b9f43c0cbe3c1ed7fc64a3dd45495bda8aca7e37c566be825e675e6538aaa2cc4735952c50bc2aeb145fc4ffd240a2398a4021"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "fast-sha256@1.3.0",
+      "name": "fast-sha256",
+      "version": "1.3.0",
+      "purl": "pkg:npm/fast-sha256@1.3.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/fast-sha256/-/fast-sha256-1.3.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/fast-sha256"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "9f5d5118ffe5ad610523f6d677280bc6123ea557a8d59608570bef3e45bb6b397facecbe1771d8459d8ae73784f669a4850a69caff6c405c7424cf5469b9e93d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "fflate@0.7.5",
+      "name": "fflate",
+      "version": "0.7.5",
+      "purl": "pkg:npm/fflate@0.7.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/fflate/-/fflate-0.7.5.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/fflate"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4227987fffdc8aceb2c07362e6a5b5f8f5cf4386c2f9754902d4b801720c2fc3fbe86ae81223b19bfa10b67d5fd36524258d7e2ac5cc25c0be476bff120e06de"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "fontsource-courier-prime@5.3.0",
+      "name": "@fontsource/courier-prime",
+      "version": "5.3.0",
+      "purl": "pkg:npm/%40fontsource/courier-prime@5.3.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@fontsource/courier-prime/-/courier-prime-5.3.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/@fontsource/courier-prime"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2888b5938546d56bfefc21a96f5014a4b914b8e01003ace6bed86ac4e646374015f011204206caeea02daaebf5e33b012406356dbe411c811b59514b804361d3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "formatjs-fast-memoize@3.1.7",
+      "name": "@formatjs/fast-memoize",
+      "version": "3.1.7",
+      "purl": "pkg:npm/%40formatjs/fast-memoize@3.1.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@formatjs/fast-memoize/-/fast-memoize-3.1.7.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/@formatjs/fast-memoize"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "cd77e12e9bc0e93efe79f76df492db070674d2d4fb36c04c0d59c3bbcae91de34dbfc29f45900ca368241b493d94afcdcdcfffde427da489ac7ee2719372a150"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "formatjs-icu-messageformat-parser@3.5.18",
+      "name": "@formatjs/icu-messageformat-parser",
+      "version": "3.5.18",
+      "purl": "pkg:npm/%40formatjs/icu-messageformat-parser@3.5.18",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@formatjs/icu-messageformat-parser/-/icu-messageformat-parser-3.5.18.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/@formatjs/icu-messageformat-parser"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c17d5e7dc2fc77b2b941aa4e4d1b0ffce2d303f929c1ee0bc2a5b23710cd839891b3c8bd8c96c2cb10793fc8dce0a396e6888bcf3d8326bf81458e71315f7e6c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "formatjs-icu-skeleton-parser@2.1.11",
+      "name": "@formatjs/icu-skeleton-parser",
+      "version": "2.1.11",
+      "purl": "pkg:npm/%40formatjs/icu-skeleton-parser@2.1.11",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@formatjs/icu-skeleton-parser/-/icu-skeleton-parser-2.1.11.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/@formatjs/icu-skeleton-parser"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8fc71498e273560907b92d10890ea06bbe942282ce15200c5a1b3b699273b47dda01d08e004eafa42f0a56f141e1c535d0e374cb6ff9a0e5663c9e37b36953c0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "intl-messageformat@11.2.15",
+      "name": "intl-messageformat",
+      "version": "11.2.15",
+      "purl": "pkg:npm/intl-messageformat@11.2.15",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/intl-messageformat/-/intl-messageformat-11.2.15.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/intl-messageformat"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5b854dcadb17c96816e65bd57219ac6fdc60039ad22aaa1f96edff210f540ad074cf847e071f4ca04930153ffedf444297f2b35281f440619ef65a691794aebd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "json-schema-to-ts@3.1.1",
+      "name": "json-schema-to-ts",
+      "version": "3.1.1",
+      "purl": "pkg:npm/json-schema-to-ts@3.1.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/json-schema-to-ts/-/json-schema-to-ts-3.1.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/json-schema-to-ts"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f835a0f230891b64c49e9cbb90e9bfeff031698a1a45b8d50782c564bc926655a7f1ec46b3703838b251f7ae9c56f536e8ded7f535b197e26cc3b77302a293ea"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "lucide-react@0.468.0",
+      "name": "lucide-react",
+      "version": "0.468.0",
+      "purl": "pkg:npm/lucide-react@0.468.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/lucide-react/-/lucide-react-0.468.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/lucide-react"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ea4a184619ccd8dd0619921d5f349e88dc20bafd60b7f1408d93a23e5efaae8062df12845dae1699fa71810c134cbe0a8a95e379fae77f7a15e08b18862e0914"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "lucide-react@1.74.0",
+      "name": "lucide-react",
+      "version": "1.74.0",
+      "purl": "pkg:npm/lucide-react@1.74.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/lucide-react/-/lucide-react-1.74.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/@astryxdesign/theme-neutral/node_modules/lucide-react"
+        },
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/@astryxdesign/theme-stone/node_modules/lucide-react"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "03576822cff57e3d569cf6ed213ed646233a2afc3935483e06d9283a1dd2869af8a1bc120d5b7a5b108470d1f9e845a9af3b82a0a95ed4e17446a224a23c0bd4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "opentelemetry-api@1.10.0",
+      "name": "@opentelemetry/api",
+      "version": "1.10.0",
+      "purl": "pkg:npm/%40opentelemetry/api@1.10.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@opentelemetry/api/-/api-1.10.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/@opentelemetry/api"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "94c9327acf221eb1be9a4e961fb5fbd0c7422c8d914b41703416353f243c51e99a8a31369b99afe40d0d8b2dc7b5b61316b82450442314c5e64809368500ee3d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "orderedmap@2.1.1",
+      "name": "orderedmap",
+      "version": "2.1.1",
+      "purl": "pkg:npm/orderedmap@2.1.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/orderedmap/-/orderedmap-2.1.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/orderedmap"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4ef016c62d270ded63febb4c7167088fde3e15f7ba9fbce1a30df7878d122b19ac9a8cece9dcff7be11a8f299fa0570777bb31367f321ccf3cdfdba2c4c395ea"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pg-cloudflare@1.4.1",
+      "name": "pg-cloudflare",
+      "version": "1.4.1",
+      "purl": "pkg:npm/pg-cloudflare@1.4.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/pg-cloudflare/-/pg-cloudflare-1.4.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/pg-cloudflare"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e8f41bb05599729f44989130cb97064362daf80316a4fe3a9606dbf17f94fd7b07214c1e603342a5eb8a724e51c4bd8c755162ee4adb6c48b99d7e1987b261ad"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pg-connection-string@2.14.1",
+      "name": "pg-connection-string",
+      "version": "2.14.1",
+      "purl": "pkg:npm/pg-connection-string@2.14.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/pg-connection-string/-/pg-connection-string-2.14.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/pg-connection-string"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a91de418d3c12e908db73d1ebdb280d18fcc4455f0492753fa94c9bd8a7f6d74dc45e65bbd7d64cc5d08c93735427c6a17b0196ce78184d2fc47999841957f30"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pg-int8@1.0.1",
+      "name": "pg-int8",
+      "version": "1.0.1",
+      "purl": "pkg:npm/pg-int8@1.0.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/pg-int8/-/pg-int8-1.0.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/pg-int8"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "582b5a6d2eadddcf129290c15256f59233acee5ebac6c19d2a920f66c838c11f81dfebbd500ba6da8752b05f6d9efc60f348786712d6332e294633ac148a90a7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pg-pool@3.14.0",
+      "name": "pg-pool",
+      "version": "3.14.0",
+      "purl": "pkg:npm/pg-pool@3.14.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/pg-pool/-/pg-pool-3.14.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/pg-pool"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "80ab4f9057503d4dc392ca2854b8bd2ec8d9c6bb015192296beeda571f8b579a4d8742b33f86657ae776a68f82a27af16ee5c6049e877deafa85d829201a416b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pg-protocol@1.16.1",
+      "name": "pg-protocol",
+      "version": "1.16.1",
+      "purl": "pkg:npm/pg-protocol@1.16.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/pg-protocol/-/pg-protocol-1.16.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/pg-protocol"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a7d54e14c88707f65b2404deb5b83ef7d3f1b2c4d5490467cae3d243aee6375fb52813a365a67cdd943396d9f13e12704ac0b79f0563275d0354995eadb1732e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pg-types@2.2.0",
+      "name": "pg-types",
+      "version": "2.2.0",
+      "purl": "pkg:npm/pg-types@2.2.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/pg-types/-/pg-types-2.2.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/pg-types"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a9300096b12c97cb383a211063af700ef70c21d40deb0773e688d088ecba61132eca7c5e9ce3743b9a02a4923a96c85ceac720018f2abc9d8e9ffa7e09763418"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pg@8.20.0",
+      "name": "pg",
+      "version": "8.20.0",
+      "purl": "pkg:npm/pg@8.20.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/pg/-/pg-8.20.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/pg"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "95d84cc73dabf1f97fe909179c10f7091f7fc60ebde284fa0d9436b3a73f448dbc3a3b523a9c673eb50218e049e3a442531716771de9ea4c3fc670c78cabda44"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pgpass@1.0.5",
+      "name": "pgpass",
+      "version": "1.0.5",
+      "purl": "pkg:npm/pgpass@1.0.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/pgpass/-/pgpass-1.0.5.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/pgpass"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "15d5bdaff8d066149ea21b35677b08d72c4540d16f31c9e67ee8f85813144f13ab0322cc693704d5a00c0624e56cc35a5ef04242e562d11ee177cb9d0d23fbba"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "postgres-array@2.0.0",
+      "name": "postgres-array",
+      "version": "2.0.0",
+      "purl": "pkg:npm/postgres-array@2.0.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postgres-array/-/postgres-array-2.0.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/postgres-array"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "56966b52a53903af5e4325b6739080d63b4b79c0ac37653f6c3e958a5ac50d6ab9fb95081153bb9dacd2dd311c1dfd73b8f60efeca86bd4bd6eb683ce915d9b8"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "postgres-bytea@1.0.1",
+      "name": "postgres-bytea",
+      "version": "1.0.1",
+      "purl": "pkg:npm/postgres-bytea@1.0.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postgres-bytea/-/postgres-bytea-1.0.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/postgres-bytea"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e7ee47a979ec64f13ae4825948c919b544404597a57a5da85d410ef2b1fcdd54bf8711f9befd6e1eab8f839c19b3cc8c01f76ff7bd4853e91c3d47338bb35505"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "postgres-date@1.0.7",
+      "name": "postgres-date",
+      "version": "1.0.7",
+      "purl": "pkg:npm/postgres-date@1.0.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postgres-date/-/postgres-date-1.0.7.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/postgres-date"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b2e0e68cb55083bf2730ad94678e788401be3805be1d03d9ea7fbe4cd0d45fe2f4fae5252f2c27a3124a0e8bb9d599becd30a3ac297436ae89f42e613fdbcafd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "postgres-interval@1.2.0",
+      "name": "postgres-interval",
+      "version": "1.2.0",
+      "purl": "pkg:npm/postgres-interval@1.2.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postgres-interval/-/postgres-interval-1.2.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/postgres-interval"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f5985728cfebc37e74375a2fb961db1b19c687f48d278727c4788cd2bc44e15378d70b20f0ff335a7f61bff6ee2b4d113f85af94ecabfd10438a9b72c556e465"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "prosemirror-commands@1.7.2",
+      "name": "prosemirror-commands",
+      "version": "1.7.2",
+      "purl": "pkg:npm/prosemirror-commands@1.7.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/prosemirror-commands/-/prosemirror-commands-1.7.2.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/prosemirror-commands"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "aba43ab33c6a76ef5777a11c74ab2a5e086ee6741d653a41e10f72774e1645ceff8edefaddefeb4fad0ec21d0bd46618f93e3aa39ac3fbd944377e9d652e37b7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "prosemirror-history@1.5.1",
+      "name": "prosemirror-history",
+      "version": "1.5.1",
+      "purl": "pkg:npm/prosemirror-history@1.5.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/prosemirror-history/-/prosemirror-history-1.5.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/prosemirror-history"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a279709ea2af82d160eacad93a60ce021940cb51481d0a4e131391c9b5f44be0ef25ea44e6d3c02eb07d8867adff6b2aaaaade9529c1d743a888e26a02fbb60c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "prosemirror-keymap@1.2.3",
+      "name": "prosemirror-keymap",
+      "version": "1.2.3",
+      "purl": "pkg:npm/prosemirror-keymap@1.2.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/prosemirror-keymap/-/prosemirror-keymap-1.2.3.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/prosemirror-keymap"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e07b9c465a622ddd483d041736a7a8f35046b6463c022e6c98784a5bd8e33ca45cdb0408c64b20ec7975b5323621f4f607f2e05fa6df62f5f1129265eda2982b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "prosemirror-model@1.25.13",
+      "name": "prosemirror-model",
+      "version": "1.25.13",
+      "purl": "pkg:npm/prosemirror-model@1.25.13",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/prosemirror-model/-/prosemirror-model-1.25.13.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/prosemirror-model"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3250cc5868d85da60e78288ed7b8dcc9b9ed08eccf9cdfbded4d3cd3d91ed90b203edc56de7e7fb03e992b224e35480cc3588ff77a216538de2a39d127b2fa91"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "prosemirror-state@1.4.4",
+      "name": "prosemirror-state",
+      "version": "1.4.4",
+      "purl": "pkg:npm/prosemirror-state@1.4.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/prosemirror-state/-/prosemirror-state-1.4.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/prosemirror-state"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ea38981c7d822066c27e7c5d1db5d9d7683248563f7f3fee959137df71ba6cfa8867817e4d7a3d89f891f3a9c01e95a77e836339bde8e444a2ec9f14cf58d71f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "prosemirror-transform@1.12.6",
+      "name": "prosemirror-transform",
+      "version": "1.12.6",
+      "purl": "pkg:npm/prosemirror-transform@1.12.6",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/prosemirror-transform/-/prosemirror-transform-1.12.6.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/prosemirror-transform"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "369a2dd2e2104c339b6c32c28b0dd351cd3c1084f58cd72a6ee69d1becb94f88d3fb834df1fe3a00fe61ff1fbac04fbeabb35c5bcfbea01bdcd4cd305ef143fe"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "prosemirror-view@1.42.9",
+      "name": "prosemirror-view",
+      "version": "1.42.9",
+      "purl": "pkg:npm/prosemirror-view@1.42.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/prosemirror-view/-/prosemirror-view-1.42.9.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/prosemirror-view"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6ca6dfcde2993aed87d89414d93689998bba101728af75671884788d1df571b12dd73b549df501e9b286575f9f27338976b55647eb51534db4f33337a10c78c0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "react-dom@19.3.1",
+      "name": "react-dom",
+      "version": "19.3.1",
+      "purl": "pkg:npm/react-dom@19.3.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/react-dom/-/react-dom-19.3.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/react-dom"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6346c0473e77961102d4d302012b34fe3f9f681ff3aaddd1f21a6f8357bcfbad59549e142f451d0b87016d77d931c22e86b7e07882d32def9978109abd03ed29"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "react@19.3.1",
+      "name": "react",
+      "version": "19.3.1",
+      "purl": "pkg:npm/react@19.3.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/react/-/react-19.3.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/react"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "40d85676dee7ae05565901b9f10b86b004778efdc76dee266f8bf3ef0d9cb271dabdc89926075ad423cd6a5745e9e571bfdd2e7778d45e92a51cbebd80edfccb"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "rope-sequence@1.3.4",
+      "name": "rope-sequence",
+      "version": "1.3.4",
+      "purl": "pkg:npm/rope-sequence@1.3.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rope-sequence/-/rope-sequence-1.3.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/rope-sequence"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "513e440ded9cbb613fe8ee22814af93d216cdb79efbee9227161f1e869ce3e51c08a261bccdb824500ae89474725072a29a94b2a5ad82678d8d32486b173505d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "scheduler@0.28.0",
+      "name": "scheduler",
+      "version": "0.28.0",
+      "purl": "pkg:npm/scheduler@0.28.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/scheduler/-/scheduler-0.28.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/scheduler"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8eea2b7c2988908c3cb53fa9e415d29ba3c98d017fc9c11898acb3511088b7f45a64884bf8fba56d0f58bb6cf51dd3890dda834e5c40d7ec4a0661d726c73303"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "split2@4.2.0",
+      "name": "split2",
+      "version": "4.2.0",
+      "purl": "pkg:npm/split2@4.2.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/split2/-/split2-4.2.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/split2"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "51c8dc24e5a49eb36417a3cb5fcdea70733a28781528d915eb663c6b9b980d5bfdc9d19057000730aa877498ded554d6a658c6d1662908386b09d00e607e135a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "stablelib-base64@1.0.1",
+      "name": "@stablelib/base64",
+      "version": "1.0.1",
+      "purl": "pkg:npm/%40stablelib/base64@1.0.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@stablelib/base64/-/base64-1.0.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/@stablelib/base64"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d5b9cf42a4b14ae737222e8c841caca160a0e7c8fdeda523b82499ac64a60f136ab72b488b493cbad51e9c0c1364de15e665d7606b15508f73781ab2fa304e49"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "standardwebhooks@1.3.0",
+      "name": "standardwebhooks",
+      "version": "1.3.0",
+      "purl": "pkg:npm/standardwebhooks@1.3.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/standardwebhooks/-/standardwebhooks-1.3.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/standardwebhooks"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e56f6c9078ea026d9d940f705af8254cffa85f8ec95f89455d593568957bf931b5b27bd347841769580fb1c133bcec3d191ade79abccc1ba8478bf8c1a16470a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "styleq@0.2.1",
+      "name": "styleq",
+      "version": "0.2.1",
+      "purl": "pkg:npm/styleq@0.2.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/styleq/-/styleq-0.2.1.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/styleq"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2f44d1d0d41bf97e3f92d0c42a68d6ca9dbb8256be2d4622fdbcb99394a32977fafe9bd93fbc1bc0407927eb6ac5d1553e0cdbb2ecfe77845349c3bf419aae07"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "stylexjs-stylex@0.19.2",
+      "name": "@stylexjs/stylex",
+      "version": "0.19.2",
+      "purl": "pkg:npm/%40stylexjs/stylex@0.19.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@stylexjs/stylex/-/stylex-0.19.2.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/@stylexjs/stylex"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "9747d184e059e2b1626741a7b584a5a789583b974f4f5d45de62dbecee1284ae9e13558e8c7b6ff461c6419bb31c96d09237046918cf4a9067ea2b48ef25dcdd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ts-algebra@2.0.0",
+      "name": "ts-algebra",
+      "version": "2.0.0",
+      "purl": "pkg:npm/ts-algebra@2.0.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/ts-algebra/-/ts-algebra-2.0.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/ts-algebra"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "14f02134f14cae4c33efa3fb71d8dd9a24a1c0cca765837a4a03ae8c3d6ead8e28366f343aef6831d99b478e4ba2d70a397a32ef04a61e444513a3316eb85e7f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "types-react@19.3.0",
+      "name": "@types/react",
+      "version": "19.3.0",
+      "purl": "pkg:npm/%40types/react@19.3.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/react/-/react-19.3.0.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/@types/react"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "374ac50ae1fd628c46f7f9bad65f4c7e924a7e62ce554d1e9bb8a9233e9346049292f45e2c1f6f2fce4607ecabf01b3995eaa9be0f7a252c05e194b5b38be242"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "w3c-keyname@2.2.8",
+      "name": "w3c-keyname",
+      "version": "2.2.8",
+      "purl": "pkg:npm/w3c-keyname@2.2.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/w3c-keyname/-/w3c-keyname-2.2.8.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/w3c-keyname"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "769a2306136c08d37b4fcd939bb936e80e86f4c2f7364843b27c3d9ff7a8c52465541078084b4843f29308b2361707f76ad6925d1858164422dd29671703ef3d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "xtend@4.0.2",
+      "name": "xtend",
+      "version": "4.0.2",
+      "purl": "pkg:npm/xtend@4.0.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/xtend/-/xtend-4.0.2.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/xtend"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2ca614d620172575200179fd5118e2bbe3168725171ecbdfa7b99cb989bd75250a2b4fc28edad4c050310fcdbf98259bb4bb068c521a774c08b28778ceb4c011"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "yaml@2.8.4",
+      "name": "yaml",
+      "version": "2.8.4",
+      "purl": "pkg:npm/yaml@2.8.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/yaml/-/yaml-2.8.4.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/yaml"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "9a5fc93ce8fd7ce40af113675a88c0ebb19b6740295c0525376510725c2fd9e5604e09fb3bd820f68ee969958a329e20d07de74cbb52f4b573864a4e1482b3a2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "zod@4.6.7",
+      "name": "zod",
+      "version": "4.6.7",
+      "purl": "pkg:npm/zod@4.6.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/zod/-/zod-4.6.7.tgz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "swdr:package-lock:path",
+          "value": "node_modules/zod"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "83c5b60f6914e9af2e9ed734e777d7d6e5412b333bcaa0315bfdf3c24f37fba472176f9228eb95f9cd30043854c335753da19aa66647fab99c5333dffb7086c2"
+        }
+      ]
+    }
+  ]
+}
